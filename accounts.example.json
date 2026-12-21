@@ -1,0 +1,31 @@
+{
+  "cacheTtlSec": 60,
+  "minRefreshIntervalSec": 10,
+  "perAccountTimeoutSec": 10,
+  "binaries": {
+    "codexbar": "codexbar",
+    "agy": "agy"
+  },
+  "accounts": [
+    {
+      "providerInstanceId": "codex",
+      "displayName": "Codex",
+      "adapter": "codexbar",
+      "provider": "codex"
+    },
+    {
+      "providerInstanceId": "antigravity",
+      "displayName": "account-1",
+      "adapter": "agy",
+      "plan": "AI Pro",
+      "profileDir": "~/.config/t3-quota-mcp/agy-profiles/account-1"
+    },
+    {
+      "providerInstanceId": "antigravity_2",
+      "displayName": "account-2",
+      "adapter": "agy",
+      "plan": "AI Ultra",
+      "profileDir": "~/.config/t3-quota-mcp/agy-profiles/account-2"
+    }
+  ]
+}
